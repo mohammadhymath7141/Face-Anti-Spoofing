@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual Env
+fas_env/
+
+# Dataset (IMPORTANT)
+data/
+
+# Models
+saved_models/
+*.pth
+
+# Node
+frontend/node_modules/
+
+# Env
+.env
+
+# Misc
+.vscode/
+*.log
